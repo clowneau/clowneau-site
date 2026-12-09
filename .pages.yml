@@ -1,0 +1,107 @@
+
+media:
+  input: static/images
+  output: /images
+  categories: [image]
+  rename: safe
+
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: content/posts
+    filename: "{primary}.md"
+    exclude:
+      - _index.md
+    view:
+      fields: [title, date, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+      - name: draft
+        label: Draft
+        type: boolean
+        default: true
+      - name: description
+        label: Description
+        type: string
+      - name: body
+        label: Article
+        type: rich-text
+        options:
+          preserve: [hugo-shortcodes]
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: content/pages
+    filename: "{primary}.md"
+    exclude:
+      - _index.md
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+      - name: draft
+        label: Draft
+        type: boolean
+        default: true
+      - name: description
+        label: Description
+        type: string
+      - name: body
+        label: Content
+        type: rich-text
+        options:
+          preserve: [hugo-shortcodes]
+
+  - name: home
+    label: Home
+    type: file
+    path: content/_index.md
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: description
+        label: Description
+        type: string
+      - name: body
+        label: Content
+        type: rich-text
+
+  - name: posts-index
+    label: Posts index
+    type: file
+    path: content/posts/_index.md
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: body
+        label: Content
+        type: rich-text
+
+  - name: social-links
+    label: Social links
+    type: file
+    path: data/social/links.yaml
+    format: code
+
+settings:
+  content:
+    merge: true
