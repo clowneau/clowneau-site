@@ -46,5 +46,18 @@
   font-size: 40px !important;
   font-weight: 700;
   line-height: 1.2;
-  margin-bottom: 24px;
+  margin-bottom: 8px;
+}
+
+.page-blog-single .intro {
+  margin-bottom: 32px;
+}
+
+.page-blog-single .post-date {
+  font-size: 16px;
+  color: var(--on-surface-variant);
+}
+
+.page-blog-single .blog {
+  max-width: 85ch;
 }
