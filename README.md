@@ -28,9 +28,7 @@ hugo new content posts/my-post.md
 
 New album review:
 
-```bash
-hugo new content listening/my-album.md
-```
+
 
 Both commands automatically generate front matter using their respective archetypes.
 
@@ -52,4 +50,3 @@ Live website: https://clowneau.com/
 - `draft: false` makes content eligible for publishing.
 - Images go in `static/images/`.
 - Blog posts go in `content/posts/`.
-- Album reviews go in `content/listening/`.

@@ -1,5 +1,5 @@
 baseURL = "https://clowneau.com/"
-languageCode = "en-au"
+locale = "en-au"
 title = "clowneau"
 theme = "fraktur"
 
@@ -22,11 +22,6 @@ theme = "fraktur"
     url = "/posts/"
     weight = 2
 
-  [[menu.main]]
-    identifier = "listening"
-    name = "Listening"
-    url = "/listening/"
-    weight = 3
 
   [[menu.main]]
     identifier = "projects"
